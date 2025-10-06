@@ -1,0 +1,7 @@
+kahvi coffee
+kirja book
+elokuva movie
+sanakirja dictionary
+mustikka blueberry
+puhelin phone
+ohjain controller
